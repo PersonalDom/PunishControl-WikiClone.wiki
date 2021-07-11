@@ -75,3 +75,5 @@ PunishControl features a way to log why a player's punishment was removed. This 
 
 # Web Interface
 PunishControl also includes an easy to install web interface, which helps to monitor punishments from wherever you are. It also features an easy to use rest API & server statistics. In contrast to some web-interfaces provided by competing plugins, the installation process is streamlined and very straightforward. More information can be found [here]().
+
+This wiki was made by Shifty for Simplix Softworks. :)
